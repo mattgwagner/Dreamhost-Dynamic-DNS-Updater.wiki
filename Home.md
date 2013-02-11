@@ -1,0 +1,1 @@
+Welcome to the Dreamhost-Dynamic-DNS-Updater wiki!
