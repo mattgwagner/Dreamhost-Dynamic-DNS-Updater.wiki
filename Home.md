@@ -20,3 +20,5 @@ Run `install.cmd` from the root of the directory from the command line to instal
 Currently, there is no real exception handling in place and the log configuration is the only real output of the service.
 
 ## Pre-Built Binary ##
+
+Here is a link to a pre-built binary from my local machine. Your mileage my vary. [v0.0.1](https://github.com/mattgwagner/Dreamhost-Dynamic-DNS-Updater/wiki/v0.0.1.zip)
