@@ -11,9 +11,17 @@ Simple logging is doing via NLog to `Logging.log` where the executable is run, b
 
 ## Installation ##
 
-After the project is built, add your DreamHost API key and host information into the app.config file.
+After the project is built, add your DreamHost API key and host information into the Service/App.config file.
+
+    <add key="API_Key" value="XXXXXXXXXXXX" />
+    <add key="DH_User" value="" /> <!-- This is no longer used -->
+    <add key="HostnameCSV" value="host.example.com" />
 
 Run `install.cmd` from the root of the directory from the command line to install the Windows Service.
+
+## Uninstalling ##
+
+To remove the service once it has been installed or if the API key or hostname changes, run `sc.exe delete DreamHostDynamicDNSUpdater` from the command prompt with administrator privileges.
 
 ## Notes ##
 
